@@ -1,10 +1,14 @@
 ---
+title: Home
 icon: lucide/rocket
 ---
 
-# prowse.tech
+# Welcome!
 
-Hands-on Linux, virtualization, and infrastructure reference notes built around practical labs, video walkthroughs, and structured series.
+I'm Dave. Welcome to my websit
+
+
+ Hands-on Linux, virtualization, and infrastructure reference notes built around practical labs, video walkthroughs, and structured series.
 
 Every lab exercise referenced in my YouTube videos lives in the [**hands-on-linux**](https://github.com/daveprowse/hands-on-linux) repository so you can clone the files, follow along step by step, and revisit commands whenever you need them.
 

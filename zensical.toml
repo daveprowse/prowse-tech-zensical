@@ -10,6 +10,7 @@ extra_css = [
 
 extra_javascript = [
   "javascripts/pip-video.js",
+  "javascripts/nav-collapse.js",
 ]
 
 [[project.theme.palette]]
@@ -90,9 +91,11 @@ features = [
   # "toc.integrate",
 ]
 
-# logo = "assets/logo.png"
+
 
 # [project.theme.icon]
+logo = "assets/logo.png"
+
 # logo = "lucide/smile"
 
 # [project.theme.font]

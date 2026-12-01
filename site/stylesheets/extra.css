@@ -41,34 +41,52 @@ html {
   --md-accent-fg-color--transparent: rgba(41, 146, 207, 0.16);
 }
 
-/* Header bar styling in light mode */
-[data-md-color-scheme="default"] header,
-[data-md-color-scheme="default"] .md-header {
-  background-color: var(--brand-orange);
-  color: #FFFFFF;
+/* Header bar: neutral gray so the orange in the logo stands out */
+:root {
+  --pt-header-bg: #EDEDED;
+  --pt-header-fg: #2B2B2B;
+  --pt-header-border: #D6D6D6;
+  --pt-search-bg: #FFFFFF;
 }
 
-[data-md-color-scheme="default"] .md-header a,
-[data-md-color-scheme="default"] .md-header button,
-[data-md-color-scheme="default"] .md-header__title,
-[data-md-color-scheme="default"] .md-header__topic {
-  color: #FFFFFF;
+[data-md-color-scheme="slate"] {
+  --pt-header-bg: #2A2D33;
+  --pt-header-fg: #E6E6E6;
+  --pt-header-border: #3A3E46;
+  --pt-search-bg: #1E2127;
 }
 
-[data-md-color-scheme="default"] .md-header a:hover,
-[data-md-color-scheme="default"] .md-header button:hover {
+.md-header {
+  background-color: var(--pt-header-bg);
+  color: var(--pt-header-fg);
+  border-bottom: 1px solid var(--pt-header-border);
+}
+
+.md-header a,
+.md-header button,
+.md-header label,
+.md-header__title,
+.md-header__topic,
+.md-header .md-source {
+  color: var(--pt-header-fg);
+}
+
+.md-header .md-header__button:hover,
+.md-header .md-source:hover {
   color: #FFFFFF;
   background-color: var(--brand-blue);
   border-radius: 0.25rem;
 }
 
-[data-md-color-scheme="default"] .md-search__input {
-  background-color: rgba(255, 255, 255, 0.18);
-  color: #FFFFFF;
+.md-header .md-search__button,
+.md-header .md-search__input {
+  background-color: var(--pt-search-bg);
+  color: var(--pt-header-fg);
+  border: 1px solid var(--pt-header-border);
 }
 
-[data-md-color-scheme="default"] .md-search__input::placeholder {
-  color: rgba(255, 255, 255, 0.85);
+.md-header .md-search__input::placeholder {
+  color: rgba(128, 128, 128, 0.9);
 }
 
 /* Links & active nav highlights */
@@ -235,4 +253,166 @@ html {
 /* Keep "Copied to clipboard" toast above popped-out video */
 .md-dialog {
   z-index: 1200 !important;
+}
+/* ==========================================================================
+   3. Left-Aligned Layout & Collapsible Navigation
+   --------------------------------------------------------------------------
+   Column widths are never changed here. The theme's grid is 61rem wide with
+   two 12.1rem sidebars; we only move the grid to the left edge, and when the
+   navigation is collapsed we shrink the grid by exactly the sidebar width so
+   the content column keeps its size and the free space ends up on the right.
+   ========================================================================== */
+:root {
+  --pt-grid-width: 61rem;
+  --pt-nav-width: 12.1rem;
+}
+
+@media screen and (min-width: 76.25em) {
+  /* 1. Left-align header, main grid and footer on wide screens */
+  .md-grid {
+    margin-left: 0;
+    margin-right: auto;
+  }
+
+  /* 2. Collapsed navigation: hide the left column, keep every other width */
+  html.pt-nav-collapsed .md-sidebar--primary {
+    display: none;
+  }
+
+  html.pt-nav-collapsed .md-main__inner.md-grid {
+    max-width: calc(var(--pt-grid-width) - var(--pt-nav-width));
+  }
+
+  /* Round toggle button straddling the right edge of the navigation column.
+     It sits above the breadcrumb row so it never covers content. */
+  .pt-nav-toggle {
+    position: fixed;
+    top: 2.9rem;
+    left: calc(var(--pt-nav-width) - 0.8rem);
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    padding: 0;
+    color: #FFFFFF;
+    background: var(--brand-orange);
+    border: 2px solid var(--md-default-bg-color);
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: background-color 125ms, transform 125ms;
+  }
+
+  .pt-nav-toggle svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    fill: currentcolor;
+    transition: transform 200ms;
+  }
+
+  .pt-nav-toggle:hover,
+  .pt-nav-toggle:focus-visible {
+    background: var(--brand-blue);
+    transform: scale(1.1);
+    outline: none;
+  }
+
+  /* Hover label ("Collapse" / "Expand") */
+  .pt-nav-toggle::after {
+    content: attr(data-label);
+    position: absolute;
+    left: calc(100% + 0.5rem);
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 0.2rem 0.5rem;
+    font-size: 0.6rem;
+    font-weight: 600;
+    white-space: nowrap;
+    color: #FFFFFF;
+    background: #1b1f24;
+    border-radius: 0.25rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 125ms;
+  }
+
+  .pt-nav-toggle:hover::after,
+  .pt-nav-toggle:focus-visible::after {
+    opacity: 1;
+  }
+
+  html.pt-nav-collapsed .pt-nav-toggle {
+    left: 0.3rem;
+  }
+
+  html.pt-nav-collapsed .pt-nav-toggle svg {
+    transform: rotate(180deg);
+  }
+}
+
+/* Below the desktop breakpoint the theme already uses a slide-out drawer */
+@media screen and (max-width: 76.234375em), print {
+  .pt-nav-toggle {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   4. Header Logo Replaces Book Icon + Site Title
+   --------------------------------------------------------------------------
+   The logo image is set in zensical.toml (theme logo = assets/logo.png) and
+   stays the home link. The site-name text is hidden but its space is kept,
+   so the search and other header buttons stay where they were.
+   ========================================================================== */
+.md-header__button.md-logo {
+  padding: 0.2rem 0;
+}
+
+.md-header__button.md-logo img {
+  height: 1.08rem;
+  width: auto;
+  max-width: 16rem;
+  object-fit: contain;
+}
+
+.md-header__title {
+  visibility: hidden;
+}
+
+/* No blue hover box behind the logo */
+[data-md-color-scheme="default"] .md-header a.md-logo:hover,
+.md-header a.md-logo:hover {
+  background-color: transparent;
+  opacity: 0.85;
+}
+
+/* Keep the logo visible on smaller screens too (theme hides it there) */
+@media screen and (max-width: 76.234375em) {
+  .md-header__button.md-logo {
+    display: inline-block;
+  }
+
+  /* Menu button first, then the logo */
+  .md-header__inner > label[for="__drawer"] {
+    order: -1;
+  }
+}
+
+/* On phones, never let the logo push the header buttons off screen */
+@media screen and (max-width: 44.984375em) {
+  .md-header__button.md-logo img {
+    max-width: calc(100vw - 7rem);
+  }
+}
+
+/* ==========================================================================
+   5. Hide the Home Page Entry at the Top of the Left Navigation
+   --------------------------------------------------------------------------
+   The logo in the header already links home, so the "prowse.tech" entry
+   (docs/index.md) is not needed in the nav list.
+   ========================================================================== */
+.md-nav--primary > .md-nav__list > .md-nav__item:first-child:not(.md-nav__item--nested) {
+  display: none;
 }

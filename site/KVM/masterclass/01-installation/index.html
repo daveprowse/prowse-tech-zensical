@@ -10,13 +10,15 @@
       
       
       
-        <link rel="canonical" href="https://www.example.com/kvm/masterclass/bridges-lab/">
+        <link rel="canonical" href="https://www.example.com/KVM/masterclass/01-installation/">
       
       
       
       
-        <link rel="prev" href="../01-installation/">
+        <link rel="prev" href="../../..">
       
+      
+        <link rel="next" href="../bridges-lab/">
       
       
         
@@ -27,7 +29,7 @@
     
     
       
-        <title>KVM Networking & Linux Bridges - PROWSE TECH</title>
+        <title>KVM Masterclass Part 1: Installation & Libvirt Setup - PROWSE TECH</title>
       
     
     
@@ -101,8 +103,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="../../.." title="PROWSE TECH" class="md-header__button md-logo" aria-label="PROWSE TECH" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+  <img src="../../../assets/logo.png" alt="PROWSE TECH">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -120,7 +121,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              KVM Networking &amp; Linux Bridges
+              KVM Masterclass Part 1: Installation &amp; Libvirt Setup
             
           </span>
         </div>
@@ -242,8 +243,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../../.." title="PROWSE TECH" class="md-nav__button md-logo" aria-label="PROWSE TECH" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+  <img src="../../../assets/logo.png" alt="PROWSE TECH">
 
     </a>
     PROWSE TECH
@@ -279,7 +279,7 @@
   <span class="md-ellipsis">
     
   
-  prowse.tech
+  Home
 
     
   </span>
@@ -327,7 +327,7 @@
   <span class="md-ellipsis">
     
   
-  Kvm
+  KVM
 
     
   </span>
@@ -343,7 +343,7 @@
               <span class="md-nav__icon md-icon"></span>
               
   
-  Kvm
+  KVM
 
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
@@ -408,33 +408,6 @@
                   
   
   
-  
-  
-    <li class="md-nav__item">
-      <a href="../01-installation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  KVM Masterclass Part 1: Installation &amp; Libvirt Setup
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-                
-              
-                
-                  
-  
-  
     
   
   
@@ -454,7 +427,7 @@
   <span class="md-ellipsis">
     
   
-  KVM Networking &amp; Linux Bridges
+  KVM Masterclass Part 1: Installation &amp; Libvirt Setup
 
     
   </span>
@@ -471,7 +444,7 @@
   <span class="md-ellipsis">
     
   
-  KVM Networking &amp; Linux Bridges
+  KVM Masterclass Part 1: Installation &amp; Libvirt Setup
 
     
   </span>
@@ -508,77 +481,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#go-deeper-on-oreilly" class="md-nav__link">
+  <a href="#lab-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Go Deeper on O'Reilly
+        Lab Commands
       </span>
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#lab-instructions" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Lab Instructions
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Lab Instructions">
+    <nav class="md-nav" aria-label="Lab Commands">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#networking" class="md-nav__link">
+  <a href="#1-check-cpu-virtualization-support" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Networking
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#storage" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Storage
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#packages" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Packages
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#services-logs" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Services &amp; Logs
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#users-optional" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Users <em>(Optional)</em>
+        1. Check CPU Virtualization Support
       </span>
     </span>
   </a>
@@ -587,117 +505,6 @@
         
       </ul>
     </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-bash-scripts" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        The Bash Scripts
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="The Bash Scripts">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#debian" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Debian
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#centos-rhel-fedora" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        CentOS / RHEL / Fedora
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#arch-linux" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Arch Linux
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#distro-modifications" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Distro Modifications
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Distro Modifications">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#centos-rhel-fedora_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        CentOS / RHEL / Fedora
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#arch-linux_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Arch Linux
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-bonus-from-the-video" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        The Bonus (from the video)
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#about-daves-linux-labs" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        About Dave's Linux Labs
-      </span>
-    </span>
-  </a>
   
 </li>
       
@@ -705,6 +512,33 @@
   
 </nav>
       
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bridges-lab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  KVM Networking &amp; Linux Bridges
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -779,77 +613,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#go-deeper-on-oreilly" class="md-nav__link">
+  <a href="#lab-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Go Deeper on O'Reilly
+        Lab Commands
       </span>
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#lab-instructions" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Lab Instructions
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Lab Instructions">
+    <nav class="md-nav" aria-label="Lab Commands">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#networking" class="md-nav__link">
+  <a href="#1-check-cpu-virtualization-support" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Networking
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#storage" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Storage
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#packages" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Packages
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#services-logs" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Services &amp; Logs
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#users-optional" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Users <em>(Optional)</em>
+        1. Check CPU Virtualization Support
       </span>
     </span>
   </a>
@@ -858,117 +637,6 @@
         
       </ul>
     </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-bash-scripts" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        The Bash Scripts
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="The Bash Scripts">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#debian" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Debian
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#centos-rhel-fedora" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        CentOS / RHEL / Fedora
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#arch-linux" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Arch Linux
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#distro-modifications" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Distro Modifications
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Distro Modifications">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#centos-rhel-fedora_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        CentOS / RHEL / Fedora
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#arch-linux_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Arch Linux
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-bonus-from-the-video" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        The Bonus (from the video)
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#about-daves-linux-labs" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        About Dave's Linux Labs
-      </span>
-    </span>
-  </a>
   
 </li>
       
@@ -1001,7 +669,7 @@
         
   
   <span class="md-ellipsis">
-    prowse.tech
+    Home
   </span>
 
       </a>
@@ -1037,11 +705,11 @@
     
     
       <li class="md-path__item">
-        <a href="../01-installation/" class="md-path__link">
+        <a href="././" class="md-path__link">
           
   
   <span class="md-ellipsis">
-    Kvm
+    KVM
   </span>
 
         </a>
@@ -1068,7 +736,7 @@
     
     
       <li class="md-path__item">
-        <a href="../01-installation/" class="md-path__link">
+        <a href="././" class="md-path__link">
           
   
   <span class="md-ellipsis">
@@ -1094,8 +762,8 @@
   
 
 
-<h1 id="kvm-networking-linux-bridges">KVM Networking &amp; Linux Bridges<a class="headerlink" href="#kvm-networking-linux-bridges" title="Permanent link">&para;</a></h1>
-<p>A hands-on walkthrough for configuring persistent Linux bridges (<code>br0</code>) and connecting KVM virtual machines directly to your local network.</p>
+<h1 id="kvm-masterclass-part-1-installation-libvirt-setup">KVM Masterclass Part 1: Installation &amp; Libvirt Setup<a class="headerlink" href="#kvm-masterclass-part-1-installation-libvirt-setup" title="Permanent link">&para;</a></h1>
+<p>Companion walkthrough for setting up <strong>KVM</strong> and <strong>libvirt</strong> before diving into networking, storage pools, or OpenTofu automation.</p>
 <h2 id="video-walkthrough">Video Walkthrough<a class="headerlink" href="#video-walkthrough" title="Permanent link">&para;</a></h2>
 <div class="video-lab-wrapper">
   <div class="video-lab-toolbar">
@@ -1112,162 +780,28 @@
 </div>
 </div>
 
-<h2 id="go-deeper-on-oreilly">Go Deeper on O'Reilly<a class="headerlink" href="#go-deeper-on-oreilly" title="Permanent link">&para;</a></h2>
-<div class="grid cards">
-<ul>
+<h2 id="lab-commands">Lab Commands<a class="headerlink" href="#lab-commands" title="Permanent link">&para;</a></h2>
+<h3 id="1-check-cpu-virtualization-support">1. Check CPU Virtualization Support<a class="headerlink" href="#1-check-cpu-virtualization-support" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>egrep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'(vmx|svm)'</span><span class="w"> </span>/proc/cpuinfo
+</span></code></pre></div>
+<ol>
 <li>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg></span> <strong>Linux Virtualization &amp; KVM Complete Video Course</strong></p>
-<hr />
-<p>Full structured video training covering libvirt, networking, storage pools, and production troubleshooting on O'Reilly Learning.</p>
-<p><a href="https://learning.oreilly.com/...">Watch the Course on O'Reilly</a></p>
+<p>Install KVM &amp; Libvirt Packages
+<div class="language-console highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="go">sudo apt update</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="go">sudo apt install -y qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virt-manager</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="go">sudo systemctl enable --now libvirtd</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="go">sudo usermod -aG libvirt "$USER"</span>
+</span></code></pre></div></p>
 </li>
-</ul>
-</div>
-<h2 id="lab-instructions">Lab Instructions<a class="headerlink" href="#lab-instructions" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>hostnamectl
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>uname<span class="w"> </span>-a
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>uptime
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>lscpu
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>lshw<span class="w"> </span>-short
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>lspci<span class="w"> </span>-tv
-</span></code></pre></div>
-<h3 id="networking">Networking<a class="headerlink" href="#networking" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>ip<span class="w"> </span>-br<span class="w"> </span>-c<span class="w"> </span>a<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>ip<span class="w"> </span>-c<span class="w"> </span>r
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>ss<span class="w"> </span>-tulnw
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>ping<span class="w"> </span>-c<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1</span>.1.1.1
-</span></code></pre></div>
-<h3 id="storage">Storage<a class="headerlink" href="#storage" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>lsblk
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>df<span class="w"> </span>-h
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>du<span class="w"> </span>-sh<span class="w"> </span>/*<span class="w"> </span><span class="m">2</span>&gt;/dev/null
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>free<span class="w"> </span>-h
-</span></code></pre></div>
-<h3 id="packages">Packages<a class="headerlink" href="#packages" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>sudo<span class="w"> </span>apt-get<span class="w"> </span>check
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>sudo<span class="w"> </span>dpkg<span class="w"> </span>--audit
-</span></code></pre></div>
-<h3 id="services-logs">Services &amp; Logs<a class="headerlink" href="#services-logs" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>systemctl<span class="w"> </span>status
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>systemctl<span class="w"> </span>--failed
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>top
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>journalctl<span class="w"> </span>-p<span class="w"> </span><span class="m">3</span><span class="w"> </span>-xb
-</span></code></pre></div>
-<h3 id="users-optional">Users <em>(Optional)</em><a class="headerlink" href="#users-optional" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>whoami
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>w
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>last<span class="w"> </span>-a
-</span></code></pre></div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>sudo<span class="w"> </span>-l
-</span></code></pre></div>
-<hr />
-<h2 id="the-bash-scripts">The Bash Scripts<a class="headerlink" href="#the-bash-scripts" title="Permanent link">&para;</a></h2>
-<p>Run all of the above (minus <code>top</code>) automatically — saves a markdown summary report.</p>
-<h3 id="debian">Debian<a class="headerlink" href="#debian" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>chmod<span class="w"> </span>+x<span class="w"> </span>sys_audit_debian.sh
-</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>./sys_audit_debian.sh
-</span></code></pre></div>
-<h3 id="centos-rhel-fedora">CentOS / RHEL / Fedora<a class="headerlink" href="#centos-rhel-fedora" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>chmod<span class="w"> </span>+x<span class="w"> </span>sys_audit_centos.sh
-</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>./sys_audit_centos.sh
-</span></code></pre></div>
-<blockquote>
-<p><strong>Note:</strong> Minimal CentOS installs may not include <code>lshw</code>. Install it with: <code>sudo dnf install lshw -y</code></p>
-</blockquote>
-<h3 id="arch-linux">Arch Linux<a class="headerlink" href="#arch-linux" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>chmod<span class="w"> </span>+x<span class="w"> </span>sys_audit_arch.sh
-</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>./sys_audit_arch.sh
-</span></code></pre></div>
-<blockquote>
-<p><strong>Note:</strong> Fresh Arch installs may not include <code>lshw</code> or <code>lspci</code>. Install with: <code>sudo pacman -S lshw pciutils --noconfirm</code></p>
-</blockquote>
-<hr />
-<h2 id="distro-modifications">Distro Modifications<a class="headerlink" href="#distro-modifications" title="Permanent link">&para;</a></h2>
-<h3 id="centos-rhel-fedora_1">CentOS / RHEL / Fedora<a class="headerlink" href="#centos-rhel-fedora_1" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>Category</th>
-<th>Debian Command</th>
-<th>CentOS Command</th>
-<th>Reason</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Package check</td>
-<td><code>apt-get check</code></td>
-<td><code>dnf check</code></td>
-<td>RPM-based package manager</td>
-</tr>
-<tr>
-<td>Package audit</td>
-<td><code>dpkg --audit</code></td>
-<td><code>rpm -Va --nofiles</code></td>
-<td>RPM integrity check</td>
-</tr>
-<tr>
-<td>Listening ports</td>
-<td><code>ss -tulnw</code></td>
-<td><code>ss -tulpn</code></td>
-<td><code>-p</code> adds process name on CentOS</td>
-</tr>
-</tbody>
-</table>
-<h3 id="arch-linux_1">Arch Linux<a class="headerlink" href="#arch-linux_1" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>Category</th>
-<th>Debian Command</th>
-<th>Arch Command</th>
-<th>Reason</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Package check</td>
-<td><code>apt-get check</code></td>
-<td><code>pacman -Qk</code></td>
-<td>Checks integrity of installed packages</td>
-</tr>
-<tr>
-<td>Package audit</td>
-<td><code>dpkg --audit</code></td>
-<td><code>pacman -D --check</code></td>
-<td>Scans for broken dependencies</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2 id="the-bonus-from-the-video">The Bonus (from the video)<a class="headerlink" href="#the-bonus-from-the-video" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="o">((</span><span class="m">1</span>-1<span class="o">))</span><span class="p">;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span><span class="nv">$?</span>
-</span></code></pre></div>
-<p>Mathematically? Zero. In Bash? <strong>One.</strong></p>
-<p>...You're welcome.</p>
-<hr />
-<h2 id="about-daves-linux-labs">About Dave's Linux Labs<a class="headerlink" href="#about-daves-linux-labs" title="Permanent link">&para;</a></h2>
-<p>Created by <strong>Dave Prowse</strong> — author, trainer, and maintainer of <a href="https://github.com/daveprowse/Draw-On-Gnome">Draw on Gnome</a>.</p>
-<ul>
-<li>🌐 Website: <a href="https://prowse.tech">https://prowse.tech</a></li>
-<li>🎥 YouTube: <a href="https://youtube.com/@prowsetech">https://youtube.com/@prowsetech</a></li>
-<li>💬 Discord: <a href="https://discord.com/invite/mggw8VGzUp">https://discord.com/invite/mggw8VGzUp</a></li>
-</ul>
+<li>
+<p>Verify Service &amp; Default Network
+Bash
+virsh list --all
+virsh net-list --all
+Updates &amp; Courses
+Want occasional notes when new labs or videos drop? Add your Kit form/link here, and link out to your Linux Courses and Discord from your site navigation/footer.</p>
+</li>
+</ol>
 
 
 
@@ -1307,7 +841,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../01-installation/" class="md-footer__link md-footer__link--prev" aria-label="Previous: KVM Masterclass Part 1: Installation &amp;amp; Libvirt Setup">
+          <a href="../../.." class="md-footer__link md-footer__link--prev" aria-label="Previous: Home">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
@@ -1317,11 +851,27 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                KVM Masterclass Part 1: Installation &amp; Libvirt Setup
+                Home
               </div>
             </div>
           </a>
         
+        
+          
+          <a href="../bridges-lab/" class="md-footer__link md-footer__link--next" aria-label="Next: KVM Networking &amp;amp; Linux Bridges">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                KVM Networking &amp; Linux Bridges
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
         
       </nav>
     
@@ -1362,6 +912,8 @@
       
       
         <script src="../../../javascripts/pip-video.js"></script>
+      
+        <script src="../../../javascripts/nav-collapse.js"></script>
       
     
   </body>
