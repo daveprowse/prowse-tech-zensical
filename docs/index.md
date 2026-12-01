@@ -5,7 +5,10 @@ icon: lucide/rocket
 
 # Welcome!
 
-I'm Dave. Welcome to my websit
+I'm Dave - and here you will find all of my Linux Labs and beyond. Lab docs and videos abound!
+
+
+
 
 
  Hands-on Linux, virtualization, and infrastructure reference notes built around practical labs, video walkthroughs, and structured series.

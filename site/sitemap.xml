@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://www.example.com/</loc>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/KVM/masterclass/01-installation/</loc>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/KVM/masterclass/01-installation/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/KVM/masterclass/bridges-lab/</loc>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/KVM/masterclass/bridges-lab/</loc>
       </url>
 </urlset>
