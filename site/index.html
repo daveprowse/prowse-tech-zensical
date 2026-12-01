@@ -61,7 +61,9 @@
     
       <link rel="stylesheet" href="./stylesheets/extra.css">
     
-      <link rel="stylesheet" href="./stylesheets/home-bg.css">
+      <link rel="stylesheet" href="./stylesheets/hero-terminal.css">
+    
+      <link rel="stylesheet" href="./stylesheets/link-cards.css">
     
     <script>__md_scope=new URL(".",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
@@ -249,25 +251,6 @@
         
       
       
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-rocket" viewBox="0 0 24 24"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg>
-  
-  <span class="md-ellipsis">
-    
-  
-  Home
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
       <a href="" class="md-nav__link md-nav__link--active">
         
   
@@ -285,48 +268,6 @@
   
 
       </a>
-      
-        
-
-
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      On this page
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#core-topics" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Core Topics
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#labs-videos-courses" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Labs, Videos &amp; Courses
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
       
     </li>
   
@@ -529,11 +470,6 @@
                       
                     
                     
-                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-                      <div class="md-sidebar-button__wrapper">
-                        <label class="md-sidebar-button" for="__toc"></label>
-                      </div>
-                    
                   
                   <div class="md-sidebar__inner">
                     
@@ -545,36 +481,6 @@
   
     
   
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      On this page
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#core-topics" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Core Topics
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#labs-videos-courses" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Labs, Videos &amp; Courses
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
   
 </nav>
                   </div>
@@ -603,28 +509,14 @@
 
 
 <h1 id="welcome">Welcome!<a class="headerlink" href="#welcome" title="Permanent link">&para;</a></h1>
-<p>I'm Dave - and here you will find all of my Linux Labs and beyond. Lab docs and videos abound!</p>
-<p>Hands-on Linux, virtualization, and infrastructure reference notes built around practical labs, video walkthroughs, and structured series.</p>
-<p>Every lab exercise referenced in my YouTube videos lives in the <a href="https://github.com/daveprowse/hands-on-linux"><strong>hands-on-linux</strong></a> repository so you can clone the files, follow along step by step, and revisit commands whenever you need them.</p>
-<h2 id="core-topics">Core Topics<a class="headerlink" href="#core-topics" title="Permanent link">&para;</a></h2>
-<ul>
-<li><strong>KVM &amp; Libvirt</strong> — Virtualization setup, networking, storage, and multi-part masterclasses.</li>
-<li><strong>Proxmox VE</strong> — Homelab hypervisor configuration, templates, and practical workflows.</li>
-<li><strong>OpenTofu</strong> — Infrastructure-as-code patterns and reproducible environments.</li>
-<li><strong>Prometheus</strong> — Monitoring, metrics collection, and observability notes.</li>
-<li><strong>AI</strong> — Self-hosted and practical Linux workflows for running and working with AI tools.</li>
-</ul>
-<h2 id="labs-videos-courses">Labs, Videos &amp; Courses<a class="headerlink" href="#labs-videos-courses" title="Permanent link">&para;</a></h2>
-<ul>
-<li><strong>Hands-On Linux Labs:</strong> Browse and clone lab materials at <a href="https://github.com/daveprowse/hands-on-linux"><code>github.com/daveprowse/hands-on-linux</code></a>.</li>
-<li><strong>YouTube Walkthroughs:</strong> Companion video series and step-by-step builds on <a href="https://www.youtube.com/channel/UCOzRcN_ZZbgzPDH24fnKocw">YouTube</a>.</li>
-<li><strong>Linux Courses:</strong> Full structured courses and learning paths (update link as needed).</li>
-<li><strong>O'Reilly Courses:</strong> Deep-dive courses published on O'Reilly Learning.</li>
-<li><strong>Community:</strong> Join ongoing discussions and lab questions on Discord.</li>
-</ul>
+<div class="pt-terminal"></div>
+
+<p>I'm Dave - and here you will find all of my Linux Labs... and beyond. Want to up your skills? Do it here!</p>
+<p>Every lab exercise includes in-depth step-by-steps and video walkthroughs. </p>
+<p>If you like my work, support me on <a href="https://www.youtube.com/@prowsetech" target="_blank">YouTube</a> and <a href="https://www.oreilly.com/search/?q=author%3A%22Dave%20Prowse%22&amp;order_by=relevance&amp;rows=50" target="_blank">O'Reilly</a>!</p>
 <hr />
 <blockquote>
-<p><strong>New here?</strong> Start with a topic in the left sidebar or grab the lab files from <a href="https://github.com/daveprowse/hands-on-linux"><strong>hands-on-linux</strong></a> and run through a walkthrough at your own pace.</p>
+<p><strong>New here?</strong> Start with a topic in the left sidebar. To maximize your work area, you can collapse the sidebar and undock/resize my videos so that you can watch the videos and see the commands at the same time. The lab files are also in a repository on GitHub here: <a href="https://github.com/daveprowse/daves-linux-labs" target="_blank">Dave's Linux Labs</a></p>
 </blockquote>
 
 
@@ -726,7 +618,7 @@
       
         <script src="./javascripts/nav-collapse.js"></script>
       
-        <script src="./javascripts/home-bg.js"></script>
+        <script src="./javascripts/hero-terminal.js"></script>
       
     
   </body>

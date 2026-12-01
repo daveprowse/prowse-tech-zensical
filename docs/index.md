@@ -5,32 +5,15 @@ icon: lucide/rocket
 
 # Welcome!
 
-I'm Dave - and here you will find all of my Linux Labs and beyond. Lab docs and videos abound!
+<div class="pt-terminal"></div>
 
+I'm Dave - and here you will find all of my Linux Labs... and beyond. Want to up your skills? Do it here!
 
+Every lab exercise includes in-depth step-by-steps and video walkthroughs. 
 
+If you like my work, support me on [YouTube](https://www.youtube.com/@prowsetech){target="_blank"} and [O'Reilly](https://www.oreilly.com/search/?q=author%3A%22Dave%20Prowse%22&order_by=relevance&rows=50){target="_blank"}!
 
-
- Hands-on Linux, virtualization, and infrastructure reference notes built around practical labs, video walkthroughs, and structured series.
-
-Every lab exercise referenced in my YouTube videos lives in the [**hands-on-linux**](https://github.com/daveprowse/hands-on-linux) repository so you can clone the files, follow along step by step, and revisit commands whenever you need them.
-
-## Core Topics
-
-* **KVM & Libvirt** — Virtualization setup, networking, storage, and multi-part masterclasses.
-* **Proxmox VE** — Homelab hypervisor configuration, templates, and practical workflows.
-* **OpenTofu** — Infrastructure-as-code patterns and reproducible environments.
-* **Prometheus** — Monitoring, metrics collection, and observability notes.
-* **AI** — Self-hosted and practical Linux workflows for running and working with AI tools.
-
-## Labs, Videos & Courses
-
-* **Hands-On Linux Labs:** Browse and clone lab materials at [`github.com/daveprowse/hands-on-linux`](https://github.com/daveprowse/hands-on-linux).
-* **YouTube Walkthroughs:** Companion video series and step-by-step builds on [YouTube](https://www.youtube.com/channel/UCOzRcN_ZZbgzPDH24fnKocw).
-* **Linux Courses:** Full structured courses and learning paths (update link as needed).
-* **O'Reilly Courses:** Deep-dive courses published on O'Reilly Learning.
-* **Community:** Join ongoing discussions and lab questions on Discord.
-
+ 
 ---
 
-> **New here?** Start with a topic in the left sidebar or grab the lab files from [**hands-on-linux**](https://github.com/daveprowse/hands-on-linux) and run through a walkthrough at your own pace.
+> **New here?** Start with a topic in the left sidebar. To maximize your work area, you can collapse the sidebar and undock/resize my videos so that you can watch the videos and see the commands at the same time. The lab files are also in a repository on GitHub here: [Dave's Linux Labs](https://github.com/daveprowse/daves-linux-labs){target="_blank"}

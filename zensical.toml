@@ -6,13 +6,14 @@ repo_name = "daveprowse/daves-linux-labs"
 
 extra_css = [
   "stylesheets/extra.css",
-  "stylesheets/home-bg.css",
+  "stylesheets/hero-terminal.css",
+  "stylesheets/link-cards.css",
 ]
 
 extra_javascript = [
   "javascripts/pip-video.js",
   "javascripts/nav-collapse.js",
-  "javascripts/home-bg.js",
+  "javascripts/hero-terminal.js",
 ]
 
 [project.theme]
@@ -59,6 +60,7 @@ admonition = {}
 attr_list = {}
 def_list = {}
 footnotes = {}
+link_cards = {}
 md_in_html = {}
 toc.permalink = true
 pymdownx.arithmatex.generic = true

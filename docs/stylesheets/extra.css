@@ -416,3 +416,30 @@ html {
 .md-nav--primary > .md-nav__list > .md-nav__item:first-child:not(.md-nav__item--nested) {
   display: none;
 }
+
+
+/* 6. Tinted Side Columns */
+:root { --pt-side-bg: #F3F0F4; }
+[data-md-color-scheme="slate"] {
+  --pt-side-bg: color-mix(in srgb, var(--md-default-bg-color), #FFFFFF 5%);
+}
+.md-sidebar--secondary .md-nav__title {
+  background-color: var(--pt-side-bg);
+  box-shadow: none;
+}
+@media screen and (min-width: 60em) {
+  .md-main__inner { margin-top: 0; padding-top: 1.5rem; }
+  .md-main__inner:has(> .md-sidebar--secondary:not([hidden])) {
+    background: linear-gradient(to left, var(--pt-side-bg) var(--pt-nav-width), transparent var(--pt-nav-width));
+  }
+}
+@media screen and (min-width: 76.25em) {
+  .md-main__inner:has(> .md-sidebar--secondary:not([hidden])) {
+    background:
+      linear-gradient(to right, var(--pt-side-bg) var(--pt-nav-width), transparent var(--pt-nav-width)),
+      linear-gradient(to left, var(--pt-side-bg) var(--pt-nav-width), transparent var(--pt-nav-width));
+  }
+  html.pt-nav-collapsed .md-main__inner:has(> .md-sidebar--secondary:not([hidden])) {
+    background: linear-gradient(to left, var(--pt-side-bg) var(--pt-nav-width), transparent var(--pt-nav-width));
+  }
+}

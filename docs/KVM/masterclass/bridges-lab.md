@@ -29,9 +29,15 @@ A hands-on walkthrough for configuring persistent Linux bridges (`br0`) and conn
 
     Full structured video training covering libvirt, networking, storage pools, and production troubleshooting on O'Reilly Learning.
 
-    [Watch the Course on O'Reilly](https://learning.oreilly.com/...)
+    [Watch the Course on O'Reilly](https://www.oreilly.com/videos/linux-networking-and/9780135378489/)
 
 </div>
+
+---
+
+[card](https://www.oreilly.com/videos/linux-networking-and/9780135378489/)
+
+---
 
 ## Lab Instructions
 
