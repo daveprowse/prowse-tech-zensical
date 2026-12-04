@@ -11,7 +11,7 @@ I'm Dave - and here you will find all of my Linux Labs... and beyond. Want to up
 
 Every lab exercise includes in-depth step-by-steps and video walkthroughs. 
 
-If you like my work, support me on [YouTube](https://www.youtube.com/@prowsetech){target="_blank"} and [O'Reilly](https://www.oreilly.com/search/?q=author%3A%22Dave%20Prowse%22&order_by=relevance&rows=50){target="_blank"}!
+If you like my work, support me on [O'Reilly](https://www.oreilly.com/search/?q=author%3A%22Dave%20Prowse%22&order_by=relevance&rows=50){target="_blank"} and [YouTube](https://www.youtube.com/@prowsetech){target="_blank"}!
 
  
 ---

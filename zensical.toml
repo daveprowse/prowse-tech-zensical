@@ -5,16 +5,19 @@ repo_url = "https://github.com/daveprowse/daves-linux-labs"
 repo_name = "daveprowse/daves-linux-labs"
 
 extra_css = [
-  "stylesheets/extra.css",
-  "stylesheets/hero-terminal.css",
-  "stylesheets/link-cards.css",
+  "assets/stylesheets/extra.css",
+  "assets/stylesheets/hero-terminal.css",
+  "assets/stylesheets/link-cards.css",
 ]
 
 extra_javascript = [
-  "javascripts/pip-video.js",
-  "javascripts/nav-collapse.js",
-  "javascripts/hero-terminal.js",
+  "assets/javascripts/pip-video.js",
+  "assets/javascripts/nav-collapse.js",
+  "assets/javascripts/hero-terminal.js",
 ]
+
+[project.plugins.literate-nav]
+nav_file = "SUMMARY.md"
 
 [project.theme]
 language = "en"
@@ -30,7 +33,6 @@ features = [
   "navigation.instant",
   "navigation.instant.prefetch",
   "navigation.path",
-  "navigation.sections",
   "navigation.top",
   "navigation.tracking",
   "search.highlight",
@@ -53,6 +55,8 @@ primary = "custom"
 accent = "custom"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to light mode"
+
+[project.plugins.glightbox]
 
 [project.markdown_extensions]
 abbr = {}
@@ -89,3 +93,4 @@ pymdownx.tilde = {}
 base_path = ["../daves-linux-labs"]
 url_download = true
 check_paths = true
+
