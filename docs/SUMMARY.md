@@ -1,4 +1,6 @@
 * [Home](index.md)
+* Assistants
+    * [AI test](Assistants/test.md)
 * Debian
     * [Debian Sid — GNOME 49 Upgrade Failure](Debian/debian-sid-gnome-49-upgrade-failure.md)
     * [Debian 12 Server Installation to an HP Proliant](Debian/debian-12-server-installation-to-an-hp-proliant.md)
@@ -14,7 +16,8 @@
 * Kea DHCP
     * [Kea DHCP4 Installation & Configuration](Kea/kea-dhcp4-installation.md)
 * KVM
-    * [KVM - Installation and Fundamentals](KVM/kvm.md)
+    * [KVM - TEST! DATE!!!](KVM/test.md)
+    * [KVM - Installation and Fundamentals](KVM/kvm.md)    
 * Linux Commands
     * [Basic Linux System Analysis](Linux-Commands/basic-linux-system-analysis.md)
     * [Setting up an rsyslog Server in Linux](Linux-Commands/setting-up-an-rsyslog-server-in-linux.md)

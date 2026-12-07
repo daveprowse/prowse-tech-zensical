@@ -16,4 +16,4 @@ If you like my work, support me on [O'Reilly](https://www.oreilly.com/search/?q=
  
 ---
 
-> **New here?** Start with a topic in the left sidebar. To maximize your work area, you can collapse the sidebar and undock/resize my videos so that you can watch the videos and see the commands at the same time. The lab files are also in a repository on GitHub here: [Dave's Linux Labs](https://github.com/daveprowse/daves-linux-labs){target="_blank"}
+> **New here?** Start with a topic in the left sidebar. To maximize your work area, you can collapse the sidebar, click the fullscreen button (next to the title), and undock/resize my videos so that you can watch the videos and see the lab's commands at the same time on the same screen. The lab files are also in a repository on GitHub here: [Dave's Linux Labs](https://github.com/daveprowse/daves-linux-labs){target="_blank"}. 

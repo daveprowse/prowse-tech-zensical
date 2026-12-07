@@ -4,6 +4,12 @@ Put a link on a line by itself with the text "card":
 
     [card](https://www.oreilly.com/videos/linux-networking-and/9780135378489/)
 
+For an affiliate link, the card links to the affiliate URL but takes its
+title, text and image from the real page. impact.com links that hold the page
+in ?u=... work as is. For short links, add the real page in quotes:
+
+    [card](https://oreilly.pxf.io/AbC123 "https://www.oreilly.com/videos/...")
+
 At build time the page's OpenGraph title, description and image are fetched
 once and saved in link-cards.json (repo root). Later builds read that file
 and never touch the network. Edit an entry there to change what a card
@@ -18,12 +24,17 @@ import sys
 import threading
 import urllib.request
 from html.parser import HTMLParser
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qs, urljoin, urlparse
 
 from markdown import Extension
 from markdown.preprocessors import Preprocessor
 
-CARD_RE = re.compile(r"^ {0,3}\[card\]\(\s*<?(https?://[^)\s>]+)>?\s*\)\s*$", re.I)
+CARD_RE = re.compile(
+    r'^ {0,3}\[card\]\(\s*<?(https?://[^)\s>]+)>?(?:\s+"(https?://[^"\s]+)")?\s*\)\s*$',
+    re.I,
+)
+# Affiliate links that carry the real page in a query parameter (impact.com uses u=)
+DEST_PARAMS = ("u", "url", "murl", "dest", "destination")
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -101,6 +112,23 @@ def fetch_metadata(url, timeout):
     }
 
 
+def preview_source(link, explicit=None):
+    """Page to build the card from. The card itself always links to `link`.
+
+    1. A second URL in quotes wins: [card](AFFILIATE "https://real-page")
+    2. Else a destination URL inside the link's query (?u=https://...)
+    3. Else the link itself
+    """
+    if explicit:
+        return explicit
+    query = parse_qs(urlparse(link).query)
+    for key in DEST_PARAMS:
+        for value in query.get(key, []):
+            if value.startswith(("http://", "https://")):
+                return value
+    return link
+
+
 def _shorten(text, limit):
     text = " ".join(text.split())
     return text if len(text) <= limit else text[: limit].rsplit(" ", 1)[0] + "…"
@@ -123,14 +151,14 @@ def render_card(url, data):
     parts.append('<span class="link-card__meta">')
     if data.get("icon"):
         parts.append(
-            f'<img class="link-card__icon" src="{e(data["icon"])}" alt="" '
+            f'<img class="link-card__icon off-glb" src="{e(data["icon"])}" alt="" '
             'width="16" height="16" loading="lazy" referrerpolicy="no-referrer">'
         )
     parts.append(f"<span>{e(site)}</span></span></span>")
     if data.get("image"):
         parts.append(
             '<span class="link-card__thumb">'
-            f'<img src="{e(data["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer">'
+            f'<img class="off-glb" src="{e(data["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer">'
             "</span>"
         )
     parts.append("</a></div>")
@@ -182,7 +210,8 @@ class LinkCardPreprocessor(Preprocessor):
                 out.append(line)
                 continue
             url = m.group(1)
-            placeholder = self.md.htmlStash.store(render_card(url, self._lookup(url)))
+            data = self._lookup(preview_source(url, m.group(2)))
+            placeholder = self.md.htmlStash.store(render_card(url, data))
             out.extend(["", placeholder, ""])
         return out
 

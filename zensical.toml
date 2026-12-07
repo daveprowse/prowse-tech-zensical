@@ -3,32 +3,44 @@ site_url = "https://daveprowse.github.io/prowse-tech-zensical/"
 site_name = "PROWSE TECH"
 repo_url = "https://github.com/daveprowse/daves-linux-labs"
 repo_name = "daveprowse/daves-linux-labs"
+copyright = 'If you like my work, support me on <a href="https://www.oreilly.com/search/?q=author%3A%22Dave%20Prowse%22&amp;order_by=relevance&amp;rows=50" target="_blank" rel="noopener">O&#39;Reilly</a> and <a href="https://www.youtube.com/@prowsetech" target="_blank" rel="noopener">YouTube</a>!'
 
 extra_css = [
   "assets/stylesheets/extra.css",
+  "assets/stylesheets/header-bg.css",
   "assets/stylesheets/hero-terminal.css",
   "assets/stylesheets/link-cards.css",
+  "assets/stylesheets/reading-mode.css",
+  "assets/stylesheets/reading-progress.css",
+  "assets/stylesheets/tux.css",
 ]
 
 extra_javascript = [
   "assets/javascripts/pip-video.js",
   "assets/javascripts/nav-collapse.js",
   "assets/javascripts/hero-terminal.js",
+  "assets/javascripts/footer-center.js",
+  "assets/javascripts/reading-mode.js",
+  "assets/javascripts/reading-progress.js",
+  "assets/javascripts/tux.js",
 ]
 
 [project.plugins.literate-nav]
 nav_file = "SUMMARY.md"
 
+[project.extra]
+generator = false
+
 [project.theme]
 language = "en"
+custom_dir = "overrides"
 features = [
   "announce.dismiss",
   "content.code.annotate",
   "content.code.copy",  
   "content.footnote.tooltips",
   "content.tabs.link",
-  "content.tooltips",
-  "navigation.footer",
+  "content.tooltips",  
   "navigation.indexes",
   "navigation.instant",
   "navigation.instant.prefetch",

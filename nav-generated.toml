@@ -19,7 +19,7 @@ nav = [
     { "Kea DHCP4 Installation & Configuration" = "Kea/kea-dhcp4-installation.md" },
   ]},
   { "KVM" = [
-    { "KVM - Installation and Fundamentals" = "KVM/kvm.md" },
+    { "KVM - Installation and Fundamentals" = "KVM/kvm.md" },    
   ]},
   { "Linux Commands" = [
     { "Analysis with top in Linux" = "Linux-Commands/top.md" },

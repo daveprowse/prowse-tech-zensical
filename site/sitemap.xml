@@ -175,6 +175,9 @@
         <loc>https://daveprowse.github.io/prowse-tech-zensical/Archive/2026/supermicro-mb-bios-flash-the-bane-of-mankind/</loc>
       </url>
       <url>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/Assistants/test/</loc>
+      </url>
+      <url>
         <loc>https://daveprowse.github.io/prowse-tech-zensical/Debian/changing-the-resolution-and-font-type-in-debian-server/</loc>
       </url>
       <url>
@@ -203,6 +206,9 @@
       </url>
       <url>
         <loc>https://daveprowse.github.io/prowse-tech-zensical/KVM/kvm/</loc>
+      </url>
+      <url>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/KVM/test/</loc>
       </url>
       <url>
         <loc>https://daveprowse.github.io/prowse-tech-zensical/Kea/kea-dhcp4-installation/</loc>

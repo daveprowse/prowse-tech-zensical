@@ -1,0 +1,21 @@
+{% include "partials/actions.html" %}
+{% set post_date = "" %}
+{% if page.meta and page.meta.date and page.url[:6] != "Pages/" %}
+  {% set d = (page.meta.date ~ "") | split("-") | list %}
+  {% set months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"] %}
+  {% set post_date = '<p class="pt-post-date"><time datetime="' ~ page.meta.date ~ '">' ~ months[(d[1] | int) - 1] ~ " " ~ (d[2][:2] | int) ~ ", " ~ d[0] ~ "</time></p>" %}
+{% endif %}
+{% if "\u003ch1" not in page.content %}
+  <h1>{{ page.title | d(config.site_name, true)}}</h1>
+  {{ post_date | safe }}
+  {{ page.content }}
+{% else %}
+  {% set parts = page.content | split("</h1>", 1) | list %}
+  {{ parts[0] | safe }}</h1>
+  {{ post_date | safe }}
+  {{ parts[1] | safe }}
+{% endif %}
+{% include "partials/tags.html" %}
+{% include "partials/source-file.html" %}
+{% include "partials/feedback.html" %}
+{% include "partials/comments.html" %}

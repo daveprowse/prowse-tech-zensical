@@ -1,4 +1,31 @@
+// Wrap any plain YouTube iframe (old Ghost embeds) in the pop-out markup
+function wrapLooseVideos() {
+  document
+    .querySelectorAll('.md-content iframe[src*="youtube.com/embed"], .md-content iframe[src*="youtube-nocookie.com/embed"]')
+    .forEach((iframe) => {
+      if (iframe.closest(".video-lab-wrapper")) return;
+
+      // Replace a sizing <div> that holds only this iframe; otherwise the iframe itself
+      const parent = iframe.parentElement;
+      const target = parent && parent.tagName === "DIV" && parent.children.length === 1 ? parent : iframe;
+
+      ["width", "height", "frameborder", "style"].forEach((a) => iframe.removeAttribute(a));
+
+      const wrapper = document.createElement("div");
+      wrapper.className = "video-lab-wrapper";
+      wrapper.innerHTML = `
+        <div class="video-lab-toolbar">
+          <button type="button" class="video-popout-btn">Pop out video</button>
+        </div>
+        <div class="video-frame-slot"></div>
+      `;
+      target.replaceWith(wrapper);
+      wrapper.querySelector(".video-frame-slot").append(iframe);
+    });
+}
+
 function initPopoutVideos() {
+  wrapLooseVideos();
   document.querySelectorAll(".video-lab-wrapper").forEach((wrapper) => {
     if (wrapper.dataset.pipBound === "true") return;
     wrapper.dataset.pipBound = "true";
