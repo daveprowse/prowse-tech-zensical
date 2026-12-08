@@ -451,7 +451,7 @@ html {
   box-shadow: none;
 }
 @media screen and (min-width: 60em) {
-  .md-main__inner { margin-top: 0; padding-top: 1.5rem; }
+  .md-main__inner { margin-top: 1.5rem; padding-top: 0; }
   .md-main__inner:has(> .md-sidebar--secondary:not([hidden])) {
     background: linear-gradient(to left, var(--pt-side-bg) var(--pt-nav-width), transparent var(--pt-nav-width));
   }
@@ -512,7 +512,7 @@ html {
 
 /* Support bar: always visible at the bottom of the screen */
 :root {
-  --pt-meta-height: 3.4rem;
+  --pt-meta-height: 2.35rem;
 }
 
 .md-footer-meta {
@@ -535,7 +535,7 @@ html {
 .md-footer-meta__inner {
   max-width: none;
   margin: 0;
-  padding: 0.2rem 0 0.8rem var(--pt-content-left, 0px);
+  padding: 0.2rem 0 0.3rem var(--pt-content-left, 0px);
   width: calc(var(--pt-content-left, 0px) + var(--pt-content-width, 100%));
   justify-content: center;
 }
@@ -557,4 +557,19 @@ html {
   background-image:
     linear-gradient(rgba(42, 45, 51, 0.7), rgba(42, 45, 51, 0.7)),
     url("../images/header-bg.webp");
+}
+
+/* Right-hand TOC link fix */
+@media screen and (min-width: 60em) {
+  .md-main__inner { position: relative; }
+  .md-main__inner::before {
+    content: "";
+    position: absolute;
+    top: -1.5rem;
+    left: 0;
+    right: 0;
+    height: 1.5rem;
+    background: inherit;
+    pointer-events: none;
+  }
 }

@@ -128,6 +128,8 @@ At least, that's how it looks on this website. Other websites and platforms will
 
 I mentioned that I write most of my lab documents using Markdown. Here's an example of Markdown being used in VS Code.
 
+![](../assets/images/pages/markdown-vscode-1-1-1.png)
+
 On the left side, I have written the document in Markdown. On the right, you can see the "preview" version of it in VS Code. While Markdown preview works by default in VS Code, I am using the Markdown Preview Github Styling extension. It makes the preview look just like it would on Github.com.
 
 !!! info ""

@@ -1,3 +1,4 @@
+(function () {
 // Wrap any plain YouTube iframe (old Ghost embeds) in the pop-out markup
 function wrapLooseVideos() {
   document
@@ -166,3 +167,4 @@ if (typeof document$ !== "undefined") {
 } else {
   document.addEventListener("DOMContentLoaded", initPopoutVideos);
 }
+})();

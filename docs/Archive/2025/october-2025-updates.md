@@ -69,7 +69,7 @@ Click [here](https://learning.oreilly.com/live-events/terraform-quick-start/0642
 
 ### CompTIA A+ Resources
 
-I've been working on the CompTIA A+ Resources page. Adding things periodically. Check it out [here](../../Pages/aplus.md). The more you practice and learn, the more confident you will be!
+I've been working on the CompTIA A+ Resources page. Adding things periodically. Check it out [here](../../aplus.md). The more you practice and learn, the more confident you will be!
 
 ---
 

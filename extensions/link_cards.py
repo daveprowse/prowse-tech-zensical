@@ -129,6 +129,11 @@ def preview_source(link, explicit=None):
     return link
 
 
+def _http_only(url):
+    """Keep only http(s) URLs for images, so a page can't feed in data: or javascript: URLs."""
+    return url if urlparse(url or "").scheme in ("http", "https") else ""
+
+
 def _shorten(text, limit):
     text = " ".join(text.split())
     return text if len(text) <= limit else text[: limit].rsplit(" ", 1)[0] + "…"
@@ -140,6 +145,8 @@ def render_card(url, data):
     title = data.get("title") or url
     desc = _shorten(data.get("description", ""), 220)
     site = data.get("site") or host
+    icon = _http_only(data.get("icon"))
+    image = _http_only(data.get("image"))
     parts = [
         '<div class="link-card-wrap">',
         f'<a class="link-card" href="{e(url)}" target="_blank" rel="noopener">',
@@ -149,16 +156,16 @@ def render_card(url, data):
     if desc:
         parts.append(f'<span class="link-card__desc">{e(desc)}</span>')
     parts.append('<span class="link-card__meta">')
-    if data.get("icon"):
+    if icon:
         parts.append(
-            f'<img class="link-card__icon off-glb" src="{e(data["icon"])}" alt="" '
+            f'<img class="link-card__icon off-glb" src="{e(icon)}" alt="" '
             'width="16" height="16" loading="lazy" referrerpolicy="no-referrer">'
         )
     parts.append(f"<span>{e(site)}</span></span></span>")
-    if data.get("image"):
+    if image:
         parts.append(
             '<span class="link-card__thumb">'
-            f'<img class="off-glb" src="{e(data["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer">'
+            f'<img class="off-glb" src="{e(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">'
             "</span>"
         )
     parts.append("</a></div>")

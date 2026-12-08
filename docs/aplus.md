@@ -1,7 +1,6 @@
 ---
 title: "CompTIA A+ Resources"
 description: "From the author of the best-selling Complete A+ Video Course and A+ Exam Cram: Dave Prowse"
-date: 2025-06-10
 ---
 
 # CompTIA A+ Resources

@@ -11,7 +11,13 @@
 
   var script = document.currentScript;
   var imgSrc = script ? script.src.replace(/javascripts\/tux\.js.*$/, "images/tux.webp") : "";
-  var store = window.sessionStorage;
+  var store;
+  try {
+    store = window.sessionStorage;
+    store.getItem("pt-tux-start");
+  } catch {
+    return; // storage blocked: no Tux
+  }
   var busy = false;
 
   if (!store.getItem("pt-tux-start")) store.setItem("pt-tux-start", String(Date.now()));
@@ -32,9 +38,14 @@
     }
     var h = header.getBoundingClientRect();
     var c = column.getBoundingClientRect();
-    el.style.left = (c.left - h.left) + "px";
-    el.style.width = c.width + "px";
-    return c.width >= 320 ? el : null;
+    /* Start at the post column, but never on top of the logo */
+    var logo = header.querySelector(".md-logo");
+    var start = c.left;
+    if (logo) start = Math.max(start, logo.getBoundingClientRect().right + 12);
+    var width = c.right - start;
+    el.style.left = (start - h.left) + "px";
+    el.style.width = width + "px";
+    return width >= 320 ? el : null;
   }
 
   function wait(ms) {
@@ -105,6 +116,17 @@
       if (lane()) { store.setItem("pt-tux-fish", "1"); walk(FISH_LINES[Math.floor(Math.random() * FISH_LINES.length)]); }
     }
   }
+
+  /* Follow the post column when the nav collapses or the window resizes */
+  function relane() {
+    if (document.querySelector(".pt-tux-lane")) lane();
+  }
+  window.addEventListener("resize", relane);
+  document.addEventListener("click", function () {
+    setTimeout(relane, 50);
+    setTimeout(relane, 450);
+  });
+  document.addEventListener("transitionend", relane);
 
   setInterval(check, 10000);
   document.addEventListener("visibilitychange", check);
