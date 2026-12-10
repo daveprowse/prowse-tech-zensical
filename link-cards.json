@@ -5,5 +5,12 @@
     "image": "https://www.oreilly.com/library/cover/9780135378489/1200w630h/",
     "site": "O'Reilly Media",
     "icon": "https://www.oreilly.com/favicon.ico"
+  },
+  "https://www.oreilly.com/videos/a-core-1/9780135465714/": {
+    "title": "A+ Core 1 V15 & Core 2 V15",
+    "description": "Fully understand A+ skills and prepare for the CompTIA A+ Core 1 (220-1201) and Core 2 (220-1202) exams",
+    "image": "https://www.oreilly.com/library/cover/9780135465714/1200w630h/",
+    "site": "O'Reilly Media",
+    "icon": "https://www.oreilly.com/favicon.ico"
   }
 }

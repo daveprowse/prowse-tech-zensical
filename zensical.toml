@@ -1,6 +1,6 @@
 [project]
 site_url = "https://daveprowse.github.io/prowse-tech-zensical/"
-site_name = "PROWSE TECH"
+site_name = "PROWSE TECH: LINUX... and BEYOND!"
 repo_url = "https://github.com/daveprowse/daves-linux-labs"
 repo_name = "daveprowse/daves-linux-labs"
 copyright = 'If you like my work, support me on <a href="https://oreillymedia.pxf.io/oreilly-search" target="_blank" rel="noopener">O&#39;Reilly</a> and <a href="https://www.youtube.com/@prowsetech" target="_blank" rel="noopener">YouTube</a>!'
@@ -12,6 +12,7 @@ extra_css = [
   "assets/stylesheets/link-cards.css",
   "assets/stylesheets/reading-mode.css",
   "assets/stylesheets/reading-progress.css",
+  "assets/stylesheets/signup-button.css",
   "assets/stylesheets/tux.css",
 ]
 
@@ -20,6 +21,7 @@ extra_javascript = [
   "assets/javascripts/nav-collapse.js",
   "assets/javascripts/hero-terminal.js",
   "assets/javascripts/footer-center.js",
+  "assets/javascripts/pip-code-fit.js",
   "assets/javascripts/reading-mode.js",
   "assets/javascripts/reading-progress.js",
   "assets/javascripts/tux.js",
@@ -30,6 +32,7 @@ nav_file = "SUMMARY.md"
 
 [project.extra]
 generator = false
+kit_signup_url = "signup/"
 
 [project.theme]
 language = "en"

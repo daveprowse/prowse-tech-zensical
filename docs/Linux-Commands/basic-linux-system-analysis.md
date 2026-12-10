@@ -31,35 +31,114 @@ Here's the companion video:
 
 ---
 
+<br>
+[card](https://oreillymedia.pxf.io/linux-networking-and-security "https://www.oreilly.com/videos/linux-networking-and/9780135378489/")
+
+---
+
 ## Commands
 
 Here's the list of commands for a Debian system check:
 
-- `cat /etc/os-release`
-- `hostnamectl`
-- `uptime`
-- `uname -a`
-- `ip -br -c a && ip -c r`
-- `ss -tulnw`
-- `ping -c 3 1.1.1.1`
-- `systemctl status`
-- `systemctl --failed`
-- `sudo apt-get check`
-- `sudo dpkg --audit`
-- `lsblk`
-- `lscpu`
-- `lshw -short`
-- (optional) `lspci -tv`
-- `top`
-- `free -h`
-- `df -h`
-- `du -sh /* 2>/dev/null`
-- `journalctl -p 3 -xb`
-- (Optional information for users)
-  - `whoami`
-  - `w`
-  - `last -a`
-  - `sudo -l`
+```bash
+cat /etc/os-release
+```
+
+```bash
+hostnamectl
+```
+
+```bash
+uptime
+```
+
+```bash
+uname -a
+```
+
+```bash
+ip -br -c a && ip -c r
+```
+
+```bash
+ss -tulnw
+```
+
+```bash
+ping -c 3 1.1.1.1
+```
+
+```bash
+systemctl status
+```
+
+```bash
+systemctl --failed
+```
+
+```bash
+sudo apt-get check
+```
+
+```bash
+sudo dpkg --audit
+```
+
+```bash
+lsblk
+```
+
+```bash
+lscpu
+```
+
+```bash
+lshw -short
+```
+
+(Optional)
+
+```bash
+lspci -tv
+```
+
+```bash
+top
+```
+
+```bash
+free -h
+```
+
+```bash
+df -h
+```
+
+```bash
+du -sh /* 2>/dev/null
+```
+
+```bash
+journalctl -p 3 -xb
+```
+
+**Optional information for users:**
+
+```bash
+whoami
+```
+
+```bash
+w
+```
+
+```bash
+last -a
+```
+
+```bash
+sudo -l
+```
 
 ### CentOS modifications
 

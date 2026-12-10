@@ -56,7 +56,7 @@ hostname + domain name = FQDN
 > **[Exam-Taking Techniques #5 - BE CONFIDENT!](exam-taking-techniques-5-be-confident.md)**  
 > “In my opinion, confidence is the most important element of success.”
 
-> **[Working with rsync](../../Linux-Commands/working-with-rsync.md)**  
+> **[Working with rsync](../../Linux-Tools/working-with-rsync.md)**  
 > rsync -- a fast, versatile, remote (and local) file-copying tool
 
 > **[Modifying Static IP addresses and Network Connections with nmcli](../../Linux-Commands/modifying-static-ip-addresses-and-network-connections-with-nmcli.md)**  

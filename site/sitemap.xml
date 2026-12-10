@@ -226,13 +226,13 @@
         <loc>https://daveprowse.github.io/prowse-tech-zensical/Linux-Commands/modifying-static-ip-addresses-and-network-connections-with-nmcli/</loc>
       </url>
       <url>
-        <loc>https://daveprowse.github.io/prowse-tech-zensical/Linux-Commands/setting-up-an-rsyslog-server-in-linux/</loc>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/Linux-Tools/setting-up-an-rsyslog-server-in-linux/</loc>
       </url>
       <url>
-        <loc>https://daveprowse.github.io/prowse-tech-zensical/Linux-Commands/top/</loc>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/Linux-Tools/top/</loc>
       </url>
       <url>
-        <loc>https://daveprowse.github.io/prowse-tech-zensical/Linux-Commands/working-with-rsync/</loc>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/Linux-Tools/working-with-rsync/</loc>
       </url>
       <url>
         <loc>https://daveprowse.github.io/prowse-tech-zensical/Markdown/markdown/</loc>
@@ -310,6 +310,9 @@
         <loc>https://daveprowse.github.io/prowse-tech-zensical/Pages/your-linux-troubleshooting-quick-reference/</loc>
       </url>
       <url>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/Proxmox/proxmox-prometheus-k8s/</loc>
+      </url>
+      <url>
         <loc>https://daveprowse.github.io/prowse-tech-zensical/Proxmox/raid-10-in-linux-with-proxmox-and-zfs/</loc>
       </url>
       <url>
@@ -353,6 +356,9 @@
       </url>
       <url>
         <loc>https://daveprowse.github.io/prowse-tech-zensical/exam-taking-techniques/</loc>
+      </url>
+      <url>
+        <loc>https://daveprowse.github.io/prowse-tech-zensical/signup/</loc>
       </url>
       <url>
         <loc>https://daveprowse.github.io/prowse-tech-zensical/subscribed/</loc>

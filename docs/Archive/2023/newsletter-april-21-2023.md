@@ -43,7 +43,7 @@ For some tips on how to prepare for these webinars, see [this link](../../Pages/
 
 Here's an article and video that show how to analyze system performance and work with processes using the **top**program. top is a well-known analysis program in Linux and it has served me well over the years. Enjoy!
 
-> **[Analysis with TOP in Linux](../../Linux-Commands/top.md)**  
+> **[Analysis with TOP in Linux](../../Linux-Tools/top.md)**  
 > top is the most famous of Linux analysis programs. Top displays Linux processes and shows CPU/RAM percentages for each. Use iT!
 
 ## KVM Installation and Fundamentals

@@ -16,12 +16,15 @@ and never touch the network. Edit an entry there to change what a card
 shows, or delete it to fetch it again.
 """
 
+import gzip
 import html
 import json
 import os
 import re
 import sys
 import threading
+import time
+import urllib.error
 import urllib.request
 from html.parser import HTMLParser
 from urllib.parse import parse_qs, urljoin, urlparse
@@ -30,15 +33,20 @@ from markdown import Extension
 from markdown.preprocessors import Preprocessor
 
 CARD_RE = re.compile(
-    r'^ {0,3}\[card\]\(\s*<?(https?://[^)\s>]+)>?(?:\s+"(https?://[^"\s]+)")?\s*\)\s*$',
+    r'^ {0,3}\[card\]\(\s*<?(https?://[^)\s>]+)>?(?:\s+"([^"]+)")?\s*\)\s*$',
     re.I,
 )
 # Affiliate links that carry the real page in a query parameter (impact.com uses u=)
 DEST_PARAMS = ("u", "url", "murl", "dest", "destination")
-USER_AGENT = (
+# Tried in order. Some sites (O'Reilly included) block scripts that claim to be
+# a browser but still answer link-preview crawlers, so that UA is the backup.
+USER_AGENTS = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
 )
+ISBN_RE = re.compile(r"/(97[89]\d{10})(?:/|$)")
+OREILLY_COVER = "https://www.oreilly.com/library/cover/{}/1200w630h/"
 _lock = threading.Lock()
 
 
@@ -72,20 +80,43 @@ class _MetaParser(HTMLParser):
             self.title += data
 
 
-def fetch_metadata(url, timeout):
+def _isbn(url):
+    m = ISBN_RE.search(urlparse(url).path)
+    return m.group(1) if m else None
+
+
+def _candidates(url):
+    """The page, then O'Reilly's short form /videos/-/ISBN/ (same page, other path)."""
+    urls = [url]
+    isbn = _isbn(url)
+    host = urlparse(url).hostname or ""
+    if isbn and host.endswith("oreilly.com"):
+        kind = urlparse(url).path.strip("/").split("/")[0] or "videos"
+        short = f"https://www.oreilly.com/{kind}/-/{isbn}/"
+        if short != url:
+            urls.append(short)
+    return urls
+
+
+def _get(url, timeout, agent):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "text/html,application/xhtml+xml",
+            "User-Agent": agent,
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "en-US,en;q=0.9",
+            "Accept-Encoding": "gzip",
         },
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
+        raw = resp.read(4_000_000)
+        if resp.headers.get("Content-Encoding", "").lower() == "gzip":
+            raw = gzip.decompress(raw)
         charset = resp.headers.get_content_charset() or "utf-8"
-        body = resp.read(1_500_000).decode(charset, errors="replace")
-        final_url = resp.geturl()
+        return raw.decode(charset, errors="replace"), resp.geturl()
 
+
+def _parse(body, final_url):
     p = _MetaParser()
     try:
         p.feed(body)
@@ -93,7 +124,8 @@ def fetch_metadata(url, timeout):
         pass
     m = p.meta
 
-    title = m.get("og:title") or m.get("twitter:title") or p.title.strip()
+    og_title = m.get("og:title") or m.get("twitter:title")
+    title = og_title or p.title.strip()
     desc = m.get("og:description") or m.get("twitter:description") or m.get("description", "")
     desc = re.sub(r"\s*-\s*Selection from .*$", "", desc, flags=re.S)  # O'Reilly suffix
     image = m.get("og:image") or m.get("og:image:url") or m.get("twitter:image", "")
@@ -101,8 +133,12 @@ def fetch_metadata(url, timeout):
     site = m.get("og:site_name") or host.removeprefix("www.")
     icon = urljoin(final_url, p.icon) if p.icon else f"https://{host}/favicon.ico"
 
-    if not title:
-        raise ValueError("no title found")
+    if not og_title:
+        # A bot-check or error page has a <title> but no og:title. Never cache that.
+        raise ValueError(f"no og:title (page title was {p.title.strip()[:60]!r})")
+    isbn = _isbn(final_url)
+    if not image and isbn and host.endswith("oreilly.com"):
+        image = OREILLY_COVER.format(isbn)
     return {
         "title": html.unescape(title).strip(),
         "description": html.unescape(desc).strip(),
@@ -110,6 +146,57 @@ def fetch_metadata(url, timeout):
         "site": site,
         "icon": icon,
     }
+
+
+def fetch_metadata(url, timeout):
+    """Try each URL form with each user agent, 2 rounds. Raise the last error."""
+    errors = []
+    for attempt in range(2):
+        for agent in USER_AGENTS:
+            for candidate in _candidates(url):
+                try:
+                    return _parse(*_get(candidate, timeout, agent))
+                except urllib.error.HTTPError as exc:
+                    errors.append(f"HTTP {exc.code} {candidate} [{agent[:20]}]")
+                except Exception as exc:
+                    errors.append(f"{type(exc).__name__}: {exc} {candidate} [{agent[:20]}]")
+        if attempt == 0:
+            time.sleep(2)
+    raise RuntimeError("; ".join(errors[-4:]))
+
+
+def fallback_card(url):
+    """Card data when the fetch fails: O'Reilly cover from the ISBN, no text. Not cached."""
+    isbn = _isbn(url)
+    if isbn and (urlparse(url).hostname or "").endswith("oreilly.com"):
+        return {
+            "title": "See this course on O'Reilly",
+            "description": "",
+            "image": OREILLY_COVER.format(isbn),
+            "site": "O'Reilly Media",
+            "icon": "https://www.oreilly.com/favicon.ico",
+        }
+    return {}
+
+
+def inline_card(text):
+    """Card data typed in the Markdown: "ISBN | Title | Description". No fetch.
+
+    The first field can also be an image URL, or left empty for no picture.
+    """
+    first, _, rest = text.partition("|")
+    title, _, desc = rest.partition("|")
+    first = first.strip()
+    data = {"title": title.strip(), "description": desc.strip()}
+    if re.fullmatch(r"97[89]\d{10}", first):
+        data.update(
+            image=OREILLY_COVER.format(first),
+            site="O'Reilly Media",
+            icon="https://www.oreilly.com/favicon.ico",
+        )
+    elif first.startswith(("http://", "https://")):
+        data["image"] = first
+    return data
 
 
 def preview_source(link, explicit=None):
@@ -202,10 +289,10 @@ class LinkCardPreprocessor(Preprocessor):
             try:
                 data = fetch_metadata(url, self.timeout)
             except Exception as exc:  # network error, bot block, bad HTML
-                print(f"link-cards: could not fetch {url} ({exc}); "
-                      "showing a plain card. Add it to link-cards.json by hand "
+                print(f"link-cards: could not fetch {url}\n  {exc}\n"
+                      "  Showing the cover only. Add it to link-cards.json by hand "
                       "or rebuild later.", file=sys.stderr)
-                return {}
+                return fallback_card(url)
             self._save(url, data)
             return data
 
@@ -216,8 +303,11 @@ class LinkCardPreprocessor(Preprocessor):
             if not m:
                 out.append(line)
                 continue
-            url = m.group(1)
-            data = self._lookup(preview_source(url, m.group(2)))
+            url, extra = m.group(1), m.group(2)
+            if extra and "|" in extra:
+                data = inline_card(extra)
+            else:
+                data = self._lookup(preview_source(url, extra))
             placeholder = self.md.htmlStash.store(render_card(url, data))
             out.extend(["", placeholder, ""])
         return out

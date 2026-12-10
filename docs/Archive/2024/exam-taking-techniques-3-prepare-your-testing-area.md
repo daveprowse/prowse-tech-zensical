@@ -38,7 +38,7 @@ Next, you will need to disable certain applications, such as remote control prog
     👨‍💻 ****Where to Terminate Processes****  
     Windows = Task Manager  
     macOS = Activity Monitor  
-    Linux = top or gnome-system-monitor, (see [this article](../../Linux-Commands/top.md) for more about top!)
+    Linux = top or gnome-system-monitor, (see [this article](../../Linux-Tools/top.md) for more about top!)
 
 Some testing platforms will provide a special website with a *system checker*. (The exact name of this tool may vary.) I recommend accessing the system checker when you *register* for the exam. This checker will verify that your operating system meets their minimum requirements. By accessing the system checker early on, you will know if you need to upgrade your computer.
 

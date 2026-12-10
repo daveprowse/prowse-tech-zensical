@@ -6,18 +6,18 @@ html {
 }
 
 .md-typeset {
-  font-size: 0.85rem;
+  font-size: 0.75rem;
   line-height: 1.6;
 }
 
 .md-typeset pre > code {
-  font-size: 0.82rem;
+  font-size: 0.65rem;
 }
 
 /* increase admonitions font size */
 .md-typeset .admonition,
 .md-typeset details {
-  font-size: 0.8rem;
+  font-size: 0.65rem;
 }
 
 
@@ -186,12 +186,12 @@ html {
 /* Floating corner mode */
 .video-frame-slot.is-popped-out {
   position: fixed;
-  right: 1.25rem;
-  bottom: 1.25rem;
-  width: min(520px, calc(100vw - 2.5rem));
+  right: 0rem;
+  bottom: var(--pt-meta-height);
+  width: min(26rem, calc(100vw - 2.5rem));   /* was min(520px, ...) */
   aspect-ratio: auto;
   z-index: 900;
-  border-radius: 0.5rem;
+  border-radius: 0.5rem 0 0 0;
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4);
   border: 2px solid var(--brand-blue);
   background: #111;
@@ -426,7 +426,7 @@ html {
 /* On phones, never let the logo push the header buttons off screen */
 @media screen and (max-width: 44.984375em) {
   .md-header__button.md-logo img {
-    max-width: calc(100vw - 7rem);
+    max-width: calc(100vw - 11rem);   /* was 7rem */
   }
 }
 
@@ -572,4 +572,38 @@ html {
     background: inherit;
     pointer-events: none;
   }
+}
+
+/* Wide screens: bigger text in steps (% keeps browser zoom and the
+   reader's default font size working), and the layout stretches to the
+   right edge. The post column keeps its width; the TOC column takes the
+   extra space, which leaves room for a popped-out video. */
+@media screen and (min-width: 85em)  { html { font-size: 137.5%; } }  /* 1360px+ */
+@media screen and (min-width: 96em)  { html { font-size: 156.25%; } } /* 1536px+ */
+@media screen and (min-width: 120em) { html { font-size: 175%; } }    /* 1920px+ */
+@media screen and (min-width: 160em) { html { font-size: 200%; } }    /* 2560px+ */
+
+@media screen and (min-width: 76.25em) {
+  :root { --pt-post-width: calc(var(--pt-grid-width) - 2 * var(--pt-nav-width)); }
+  .md-header__inner.md-grid,
+  .md-main__inner.md-grid,
+  html.pt-nav-collapsed .md-main__inner.md-grid {
+    max-width: none;
+  }
+  .md-content { flex: 0 0 var(--pt-post-width); max-width: var(--pt-post-width); }
+  .md-sidebar--secondary { flex-grow: 1; }
+  .md-main__inner:has(> .md-sidebar--secondary:not([hidden])) {
+    background:
+      linear-gradient(to right, var(--pt-side-bg) var(--pt-nav-width), transparent var(--pt-nav-width)),
+      linear-gradient(to right, transparent calc(var(--pt-nav-width) + var(--pt-post-width)), var(--pt-side-bg) 0);
+  }
+  html.pt-nav-collapsed .md-main__inner:has(> .md-sidebar--secondary:not([hidden])) {
+    background: linear-gradient(to right, transparent var(--pt-post-width), var(--pt-side-bg) 0);
+  }
+}
+
+/* Code copy button: right-align its "Copy to clipboard" tooltip with the
+   button, so it opens to the left (away from a popped-out video). */
+html:has(.md-typeset pre:hover, .md-code__button:focus-visible) .md-tooltip2__inner {
+  left: max(0.8rem, calc(var(--md-tooltip-host-x) + 2 * var(--md-tooltip-x) - var(--md-tooltip-width)));
 }

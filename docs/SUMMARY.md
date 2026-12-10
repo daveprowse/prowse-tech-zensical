@@ -19,13 +19,14 @@
     * [KVM - TEST! DATE!!!](KVM/test.md)
     * [KVM - Installation and Fundamentals](KVM/kvm.md)    
 * Linux Commands
-    * [Basic Linux System Analysis](Linux-Commands/basic-linux-system-analysis.md)
-    * [Setting up an rsyslog Server in Linux](Linux-Commands/setting-up-an-rsyslog-server-in-linux.md)
-    * [Working with rsync](Linux-Commands/working-with-rsync.md)
+    * [Basic Linux System Analysis](Linux-Commands/basic-linux-system-analysis.md)        
     * [Modifying Static IP addresses and Network Connections with nmcli](Linux-Commands/modifying-static-ip-addresses-and-network-connections-with-nmcli.md)
     * [How to Identify IP Hosts in Linux](Linux-Commands/identify-ip-hosts.md)
-    * [Deep Dive: The ip Command in Linux](Linux-Commands/deep-dive-the-ip-command-in-linux.md)
-    * [Analysis with top in Linux](Linux-Commands/top.md)
+    * [Deep Dive: The ip Command in Linux](Linux-Commands/deep-dive-the-ip-command-in-linux.md)    
+* Linux Tools
+    * [Analysis with top in Linux](Linux-Tools/top.md)
+    * [Setting up an rsyslog Server in Linux](Linux-Tools/setting-up-an-rsyslog-server-in-linux.md)
+    * [Working with rsync](Linux-Tools/working-with-rsync.md)
 * Markdown
     * [Markdown - My Go-to Markup Tool](Markdown/markdown.md)
 * Networking
@@ -37,6 +38,7 @@
     * [Classful versus Classless IP Networks](Networking/classful-versus-classless-ip-networks.md)
 * Proxmox
     * [RAID 10 in Linux with Proxmox and ZFS](Proxmox/raid-10-in-linux-with-proxmox-and-zfs.md)
+    * [Prometheus/K8s/Terraform - in Proxmox](Proxmox/proxmox-prometheus-k8s.md)
 * Security
     * [Installing Security Updates ONLY in Linux](Security/installing-security-updates-only-in-linux.md)
 * SSH

@@ -41,32 +41,16 @@ Click [**here**](https://www.youtube.com/playlist?list=PLO2DDwYR8wZDjx2u43SJnAlB
 <iframe width="560" height="315" src="https://www.youtube.com/embed/kOSPSkaSAcc?si=GEf7zwAfzRydWgJy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ---
+<br>
+[card](https://oreillymedia.pxf.io/aplus "https://www.oreilly.com/videos/a-core-1/9780135465714/")
 
-## A+ Video Courses
-
-Check out my complete [A+ Video Courses](https://learning.oreilly.com/course/a-core-1/9780135465714/). The Core 1 is over 30 hours of training, and the Core 2 is over 35 hours of training! Whoa!
-
-> **[A+ Core 1 V15 & Core 2 V15 - Pearson Cert Prep (Video Collection)](https://learning.oreilly.com/course/a-core-1/9780135465714/)**  
-> All topics covered to pass the CompTIA A+ Core 1 (220-1101) and the CompTIA A+ Core 2 (220-1102) exams. Description This master class includes the following courses: CompTIA A+ Core... - Selection from A+ Core 1 V15 & Core 2 V15 - Pearson Cert Prep (Video Collection) [Video]
+---
 
 ... and the companion Pearson Practice Tests:
 
 - Core 1: [Link](https://learning.oreilly.com/certifications/9780135485743/) - Four 90-question exams.
 - Core 2: [Link](https://learning.oreilly.com/certifications/9780135488768/) - Four 90-question exams.
 
-## A+ Live Training
-
-Every 6 months or so I run an A+ crash course webinar - live at O'Reilly.   
-Sign up [here](https://www.oreilly.com/live-events/comptia-a-crash-course/0642572193195/)!
-
----
-
-## 📓 A+ Articles
-
-> **[A+ Certification - Prowse Tech](https://prowse.tech/tag/a/)**  
-> Prowse Tech - learn Systems Administration and DevOps engineering with tools such as Linux, Terraform, Vault, Bash, Ansible, and more.
-
----
 
 ## 🏆 Exam-Taking Techniques
 
@@ -163,13 +147,14 @@ Ubuntu CLI - [Link](https://assets.ubuntu.com/v1/3bd0daaf-Ubuntu%20Server%20CLI%
 
 ### Remote Control Options
 
-In my videos I show how to use Remote Desktop and the [Remote Desktop Connection Manager](https://learn.microsoft.com/en-us/sysinternals/downloads/rdcman) to control remote Windows systems, but there are plenty of other tools that you might be interested including:
+In my videos I show how to use Remote Desktop and the [Remote Desktop Connection Manager](https://learn.microsoft.com/en-us/sysinternals/downloads/rdcman){target="_blank"} to control remote Windows systems, but there are plenty of other tools that you might be interested including:
 
-- NoMachine - [link](https://www.nomachine.com/) - This is my go-to tool for remotely controlling all of the systems in my lab. It allows me to connect to Windows, macOS, Linux, virtual machines, you name it. It works especially well on Linux systems—so of course, I use it a ton.
-- Remmina - [link](https://remmina.org/) - Great tool, open source, and can utilize VNC, RDP, SSH, and more.
+- RustDesk - [link](https://rustdesk.com/){target="_blank"} - This is my go-to tool for remotely controlling all of the systems in my lab. It allows me to connect to Windows, macOS, Linux, virtual machines, you name it. It works especially well on Linux systems—so of course, I use it a ton.
+- Remmina - [link](https://remmina.org/{target="_blank"}) - Great tool, open source, and can utilize VNC, RDP, SSH, and more.
+- NoMachine - [link](https://www.nomachine.com/){target="_blank"} - Great tool, however, version 10 now has a fee associated with the software.
 - There are plenty more: the aforementioned VNC (in all its forms including RealVNC), Rustdesk, Sunshine & Moonlight, X2go, AnyDesk, Kasm Workspaces, X260-Linux, Guacamole, Parsec, Twingate, and the big Internet-based players: TeamViewer, RemotePC, Splashtop, and Zoho Assist. Enough options to keep you remoting for weeks on end!
 
-For Android systems, check out [Screen Copy](https://github.com/Genymobile/scrcpy/tree/master), adb, and [AVNC](https://f-droid.org/packages/com.gaurav.avnc/). For iOS, if you have version 18 you can use internal remote control tools. Otherwise, TeamViewer or AirServer are some options.
+For Android systems, check out [Screen Copy](https://github.com/Genymobile/scrcpy/tree/master){target="_blank"}, adb, and [AVNC](https://f-droid.org/packages/com.gaurav.avnc/){target="_blank"}. For iOS, if you have version 18 you can use internal remote control tools. Otherwise, TeamViewer or AirServer are some options.
 
 ### Run Commands in Windows
 

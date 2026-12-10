@@ -62,7 +62,7 @@ date: 2023-02-01
 !!! info ""
 
     🖧 Over 10 hours of Linux networking labs! Build that Linux knowledge! 🖧 Available on: [O'Reilly](https://learning.oreilly.com/course/linux-networking/9780138358051/) and [InformIT](https://click.linksynergy.com/link?id=g%2f%2f2PZbywdw&offerid=145238.248089780138357979&bids=145238.248089780138357979&bids=145238.248089780138357979&type=2&murl=https%3a%2f%2fwww.informit.com%2ftitle%2f9780138357979&) (70% off discount code: ****PROWSE70)****  
-    Samples: [#1](../Archive/2024/using-netplan-to-set-up-a-static-ip-configuration.md), [#2](../Networking/networkmanager-tools-in-linux.md), [#3](../Linux-Commands/modifying-static-ip-addresses-and-network-connections-with-nmcli.md), [#4](../Linux-Commands/working-with-rsync.md)
+    Samples: [#1](../Archive/2024/using-netplan-to-set-up-a-static-ip-configuration.md), [#2](../Networking/networkmanager-tools-in-linux.md), [#3](../Linux-Commands/modifying-static-ip-addresses-and-network-connections-with-nmcli.md), [#4](../Linux-Tools/working-with-rsync.md)
 
 ---
 

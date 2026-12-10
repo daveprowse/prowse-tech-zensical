@@ -714,7 +714,7 @@ Here are some of the tools I have used so far to check performance and monitor t
 !!! info ""
 
     🔝 I absolutely love `top`. I use it all the time, especially with Linux servers.   
-    Check out this [deep-dive article](../Linux-Commands/top.md) I did about top.
+    Check out this [deep-dive article](../Linux-Tools/top.md) I did about top.
 
 Below you can see `nvtop` running. It measures the Nvidia GPU's processing, memory usage, temperature, fan usage, and power usage. This program is not included by default in Ubuntu 24.04 and has to be installed:
 

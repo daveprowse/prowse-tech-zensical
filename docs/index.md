@@ -8,8 +8,14 @@ icon: lucide/rocket
 
 I'm Dave - and here you will find all of my Linux Labs... and beyond. Want to up your skills? Do it here!
 
-**Tech**: I recommend a Debian virtual machine in VirtualBox. It's powerful, streamlined, and easy to install. 
+**New here?** Consider starting with one of these:
+
+- [Basic Linux System Analysis](./Linux-Commands/basic-linux-system-analysis.md)
+- or the virtualbox video
+
 
 ---
 
-> **New here?** Start with a topic in the left sidebar. To maximize your work area, you can collapse the sidebar, click the fullscreen button (next to the title), and undock/resize my videos so that you can watch the videos and see the lab's commands at the same time on the same screen. 
+??? tip "Navigational Tips   (click me!)"
+
+    > To maximize your work area, you can collapse the sidebar, click the fullscreen button (next to the title), and undock/resize my videos so that you can watch the videos and see the lab's commands at the same time on the same screen. The code/command blocks automatically resize so that they don't get hidden under the video.
